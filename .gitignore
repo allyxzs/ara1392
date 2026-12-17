@@ -1,0 +1,6 @@
+bin/.ara1392-bin
+.grafico-check.svg
+__pycache__/
+*.pyc
+.DS_Store
+target/
